@@ -1,0 +1,6 @@
+bin/
+obj/
+PublishOutput/
+*.user
+*.suo
+.vs/

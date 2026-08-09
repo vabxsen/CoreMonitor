@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CoreMonitor.App/CoreMonitor.App.csproj" />
+    <Project Path="src/CoreMonitor.Core/CoreMonitor.Core.csproj" />
+    <Project Path="src/CoreMonitor.Infrastructure/CoreMonitor.Infrastructure.csproj" />
+    <Project Path="src/CoreMonitor.Tests/CoreMonitor.Tests.csproj" />
+  </Folder>
+</Solution>
